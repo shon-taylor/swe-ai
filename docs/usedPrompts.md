@@ -16,3 +16,4 @@ Outcome key: **Kept** = used as given, **Modified** = changed after review or te
 | Oct 25 | JM | feature plan doc (Claude Doc) | Asked for a prioritized list of remaining features with a provisional schedule | Modified | AI drafted 7 features and a weekly schedule. We corrected the term end to Dec 8 and AI moved the feature freeze to Dec 2. Owners set to ST and JM by us. |
 | Oct 25 | ST | requirements.txt | Asked to add version numbers, then to list only libraries actually used | Modified | AI pinned exact versions, then removed Werkzeug and Pillow (not imported directly). Tested in a clean virtual environment: 27 passed, 99%. |
 | Oct 25 | ST | app.py | Asked whether debug was actually turned off | Guidance | AI checked the file: debug is controlled by FLASK_DEBUG and off by default. Offered an explicit debug=False option.
+| Nov 29 | ST & JM | app.py | Finished up instructions for first time users, cleaned up files, and finalized project!
