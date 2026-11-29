@@ -10,8 +10,7 @@ These are our team's ground rules for using AI coding tools on this repo, for th
 5. **Tests are written or reviewed by a human**, even if AI drafts the first pass — the assertions have to make sense to us, not just pass.
 
 ## Tools used
-- Tool: Claude Code
-- Plan/access: Free
+- Tool: Claude 
 
 ## Review responsibility
 - Backend AI-assisted changes reviewed by: Shon Taylor & Justin Morgan
